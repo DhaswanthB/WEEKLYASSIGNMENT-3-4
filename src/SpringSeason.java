@@ -1,4 +1,5 @@
-public class SpringSeason {
+public class 
+ {
     public static void main(String[] args) {
 
         int month = Integer.parseInt(args[0]);
